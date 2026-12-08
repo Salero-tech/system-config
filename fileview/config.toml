@@ -1,0 +1,9 @@
+[general]
+show_hidden = false
+enable_icons = true
+mouse_enabled = true
+
+[performance]
+git_poll_interval_secs = 5
+
+

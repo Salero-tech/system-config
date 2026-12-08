@@ -1,0 +1,9 @@
+;; kanata.kbd - Swap Esc and Caps Lock
+
+(defsrc
+  esc  caps
+)
+
+(deflayer base
+  caps esc
+)

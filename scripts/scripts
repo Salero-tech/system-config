@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+dir="$HOME/configuration/scripts"
+
+script=$(ls "$dir" \
+  | grep -v '^scripts$' \
+  | fzf)
+
+[ -z "$script" ] && exit 0
+
+bash "$dir/$script"
