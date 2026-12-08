@@ -1,6 +1,6 @@
 # configuration
 
-My NixOS + Home Manager setup and dotfiles, published as a portfolio piece.
+My NixOS + Home Manager setup and dotfiles.
 
 > [!IMPORTANT]
 > **Disclaimer:** This is a sanitized public snapshot. It is **not** the configuration I actually run.
